@@ -1,11 +1,11 @@
 # 🐱🔍 Purrlock Holmes
 
-> **A stutter-friendly voice detective game built for confident, pressure-free speaking.**  
+> **A stutter-friendly voice detective game built for confident, pressure free speaking.**  
 > Question silly animated suspects by voice or text—with zero timers and zero pause cutoffs—spot the fibs on your Clue Board, and solve 9 mysteries across 3 age bands.
 
 ## 💡 Why I Built It
 
-According to the **NIDCD (NIH)**, roughly **5% to 10% of children (around 1 in 10 to 1 in 20 kids)** experience stuttering during childhood. For many kids, the hardest part isn't just the speech itself—it's the anxiety of being rushed, interrupted, or laughed at, which slowly holds them back in classrooms and social circles.
+According to the **NIDCD (NIH)**, roughly **5% to 10% of children (around 1 in 10 to 1 in 20 kids)** experience stuttering during childhood. For many kids, the hardest part isn't just the speech itself, it's the anxiety of being rushed, interrupted, or laughed at, which slowly holds them back in classrooms and social circles.
 
 **Consistent, low-pressure speaking practice can change that—at least, it did for me.**
 
