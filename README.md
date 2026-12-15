@@ -3,11 +3,7 @@
 > **A stutter-friendly voice detective game built for confident, pressure-free speaking.**  
 > Question silly animated suspects by voice or text—with zero timers and zero pause cutoffs—spot the fibs on your Clue Board, and solve 9 mysteries across 3 age bands.
 
-![Purrlock Holmes Home Screen](docs/screenshots/01-splash.jpg)
-
----
-
-## 💡 The Story & Pitch
+## 💡 Why I Built It
 
 According to the **NIDCD (NIH)**, roughly **5% to 10% of children (around 1 in 10 to 1 in 20 kids)** experience stuttering during childhood. For many kids, the hardest part isn't just the speech itself—it's the anxiety of being rushed, interrupted, or laughed at, which slowly holds them back in classrooms and social circles.
 
@@ -15,13 +11,15 @@ According to the **NIDCD (NIH)**, roughly **5% to 10% of children (around 1 in 1
 
 At the same time, kids today grow up around phones and screens and often don't have the patience to sit through traditional speech workbooks or reading drills. Instead of fighting that reality, **Purrlock Holmes uses it to our advantage**: turning screen time into a playful mystery game where kids *want* to talk, ask questions, and catch cartoon suspects in silly lies.
 
-### Why Existing Voice Tech Fails Kids Who Stutter
+### Why Existing Voice Tech Falls Short
 Most voice assistants and speech games are built for fast, fluent speakers:
 - Pause for 1 second to catch your breath? **It cuts you off.**
 - Repeat a syllable (`"w-w-where were you?"`)? **It misunderstands or asks you to "speak clearly."**
 - Miss a timer? **Game over.**
 
 **Purrlock Holmes flips every one of those rules.**
+
+![Purrlock Holmes Home Screen](docs/screenshots/01-splash.jpg)
 
 ---
 
@@ -50,7 +48,7 @@ Most voice assistants and speech games are built for fast, fluent speakers:
 | Feature | How It Helps |
 |---|---|
 | **Patient Voice Loop** (`usePatientVoice`) | Continuously listens across pauses and restarts `SpeechRecognition` silently in the background—nothing submits until the player taps **"I'm done!"** (or switches to **Hold to Talk** or **Typing**). |
-| **Zero-Shame AI Guardrails** (`safety.js` + `geminiClient.js`) | Strips stutters/filler seamlessly, blocks shaming or negative phrases, strips PII (emails, phones, addresses), and responds warmly in character without ever commenting on how the child spoke. |
+| **Supportive AI Guardrails** (`safety.js` + `geminiClient.js`) | Strips stutters/filler seamlessly, blocks negative or discouraging phrases, strips PII (emails, phones, addresses), and responds warmly in character without ever commenting on how the child spoke. |
 | **Expressive Neural Character Voices** (`useTTS`) | Uses **Groq Orpheus (`canopylabs/orpheus-v1-english`)** for warm, character-specific voices with in-memory WAV caching, plus automatic fallback to ranked **Natural** browser voices. |
 | **Upfront Short Questions & Live Transcript** | Shows short, tappable 3–6 word starter questions above the fold alongside a live *"You're saying..."* transcript so kids can speak or tap at their own pace. |
 | **Deterministic Mystery Engine** (`gameEngine.js`) | Groq handles natural character banter via strict `json_schema` outputs, while puzzle state, clue pinning, and contradiction validation remain 100% deterministic. |
@@ -97,7 +95,7 @@ src/
 │   ├── geminiClient.js   # Groq structured-output suspect client
 │   ├── groqConfig.js     # Env + browser localStorage Groq configuration & connection test
 │   ├── offlineFallback.js# Keyword-scored offline suspect engine
-│   └── safety.js         # PII stripping & zero-shame output guardrails
+│   └── safety.js         # PII stripping & kid-friendly output guardrails
 └── hooks/
     ├── useGameState.js   # Reducer state + localStorage star persistence + full reset
     ├── usePatientVoice.js# Pause-tolerant continuous speech capture
